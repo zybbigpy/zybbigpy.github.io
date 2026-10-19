@@ -1,16 +1,16 @@
 #import "../index.typ": template, tufted
 #show: template.with(title: "Research")
 
-#tufted.margin-note[
-  #link("https://scholar.google.com/citations?user=2VhvrAIAAAAJ")[Google Scholar] \
-  \
-  #text(size: 0.85em, fill: gray)[_Updated from arXiv\ (October 2026)_]
-]
-
 = Research
+
+#html.div(class: "research-meta")[
+  #link("https://scholar.google.com/citations?user=2VhvrAIAAAAJ")[Google Scholar]
+  #html.span(class: "update-credit")[arXiv by Codex · October 2026]
+]
 
 My recent work focuses on electronic crystal phases and topological order in moiré and rhombohedral graphene multilayers, and on how phonons mediate interactions between chiral edge modes in anomalous Hall crystals. I study emergent phenomena such as charge ordering, electron-phonon coupling, and topological Hall effects in graphene multilayers and twisted heterostructures, combining analytical theory with numerical methods.
 
+#html.div(class: "publications")[
 == Publications
 
 === 2026
@@ -62,3 +62,4 @@ My recent work focuses on electronic crystal phases and topological order in moi
 
 - *#link("https://doi.org/10.1103/PhysRevLett.131.046601")[Zeeman field-induced two-dimensional Weyl semimetal phase in cadmium arsenide]* \
   #text(size: 0.85em)[Binghao Guo, *Wangqian Miao*, Victor Huang, Alexander C. Lygo, Xi Dai, Susanne Stemmer \ _Phys. Rev. Lett._ *131*, 046601 (2023)]
+]
